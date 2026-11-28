@@ -6,6 +6,14 @@
 #   Rscript code/05-dmr.R                       # defaults below
 #   MIN_COV=10 DELTA=0.2 Rscript code/05-dmr.R  # override settings
 #
+# Null (label-swap) check: CONDITIONS gives the group of each library in the
+# order SsParrT0_1, SsParrT0_2, SsParrVac_1, SsParrVac_2. Mixing the groups
+# shows how many calls arise by chance with n = 2:
+#   CONDITIONS=T0,Vac,T0,Vac OUT_DIR=output/05-dmr-null/swap1 Rscript code/05-dmr.R
+#   CONDITIONS=T0,Vac,Vac,T0 OUT_DIR=output/05-dmr-null/swap2 Rscript code/05-dmr.R
+# Output columns keep the Vac/T0 names; in a swap they mean the two
+# pseudo-groups.
+#
 # Input: the strand-merged CpG coverage files written by
 #   code/04-dedup-methylation.sh extract
 #   output/04-methylation/<lib>.CpG.CpG_report.merged_CpG_evidence.cov.gz
@@ -68,9 +76,12 @@ CORES   <- env_num("CORES", 4)
 # raven is a shared machine: run at the lowest CPU priority.
 invisible(tools::psnice(value = 19))
 
+CONDITIONS <- strsplit(Sys.getenv("CONDITIONS", "T0,T0,Vac,Vac"), ",")[[1]]
+stopifnot(length(CONDITIONS) == 4, sort(CONDITIONS) == c("T0", "T0", "Vac", "Vac"))
+
 samples <- data.table(
   id        = c("SsParrT0_1", "SsParrT0_2", "SsParrVac_1", "SsParrVac_2"),
-  condition = c("T0", "T0", "Vac", "Vac")
+  condition = CONDITIONS
 )
 samples[, file := file.path(IN_DIR, paste0(id, ".CpG.CpG_report.merged_CpG_evidence.cov.gz"))]
 missing <- samples[!file.exists(file), file]
@@ -80,6 +91,7 @@ t0  <- samples[condition == "T0", id]
 
 dir.create(OUT_DIR, recursive = TRUE, showWarnings = FALSE)
 log_msg <- function(...) cat(format(Sys.time(), "%F %T"), "|", ..., "\n")
+log_msg("groups:", paste0(samples$id, "=", samples$condition, collapse = " "))
 log_msg("settings: MIN_COV", MIN_COV, "HI_PERC", HI_PERC, "DELTA", DELTA,
         "P_DML", P_DML, "P_DMR", P_DMR, "DMR_DELTA", DMR_DELTA,
         "DMR_MIN_LEN", DMR_MIN_LEN, "DMR_MIN_CPG", DMR_MIN_CPG, "CORES", CORES)
