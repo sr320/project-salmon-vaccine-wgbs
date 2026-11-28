@@ -1,0 +1,42 @@
+Bismark report for: /home/shared/8TB_HDD_03/sr320/github/project-salmon-vaccine-wgbs/output/02-trim/SsParrT0_1_1.trimmed.fastq.gz and /home/shared/8TB_HDD_03/sr320/github/project-salmon-vaccine-wgbs/output/02-trim/SsParrT0_1_2.trimmed.fastq.gz (version: v0.24.0)
+Bismark was run with Bowtie 2 against the bisulfite genome of /home/shared/8TB_HDD_03/sr320/github/project-salmon-vaccine-wgbs/data/genome/bismark/ with the specified options: -q --score-min L,0,-0.2 -p 2 --reorder --ignore-quals --no-mixed --no-discordant --dovetail --maxins 1000
+Option '--directional' specified (default mode): alignments to complementary strands (CTOT, CTOB) were ignored (i.e. not performed)
+
+Final Alignment report
+======================
+Sequence pairs analysed in total:	76890347
+Number of paired-end alignments with a unique best hit:	56858772
+Mapping efficiency:	73.9% 
+Sequence pairs with no alignments under any condition:	7277232
+Sequence pairs did not map uniquely:	12754343
+Sequence pairs which were discarded because genomic sequence could not be extracted:	57
+
+Number of sequence pairs with unique best (first) alignment came from the bowtie output:
+CT/GA/CT:	28474855	((converted) top strand)
+GA/CT/CT:	0	(complementary to (converted) top strand)
+GA/CT/GA:	0	(complementary to (converted) bottom strand)
+CT/GA/GA:	28383860	((converted) bottom strand)
+
+Number of alignments to (merely theoretical) complementary strands being rejected in total:	0
+
+Final Cytosine Methylation Report
+=================================
+Total number of C's analysed:	2649515996
+
+Total methylated C's in CpG context:	219457244
+Total methylated C's in CHG context:	2359186
+Total methylated C's in CHH context:	7073058
+Total methylated C's in Unknown context:	34427
+
+Total unmethylated C's in CpG context:	38429084
+Total unmethylated C's in CHG context:	587904267
+Total unmethylated C's in CHH context:	1794293157
+Total unmethylated C's in Unknown context:	573487
+
+C methylated in CpG context:	85.1%
+C methylated in CHG context:	0.4%
+C methylated in CHH context:	0.4%
+C methylated in unknown context (CN or CHN):	5.7%
+
+
+Bismark completed in 0d 6h 28m 20s

@@ -1,0 +1,21 @@
+2026-11-28 13:48:37 | groups: SsParrT0_1=T0 SsParrT0_2=Vac SsParrVac_1=T0 SsParrVac_2=Vac 
+2026-11-28 13:48:37 | settings: MIN_COV 5 HI_PERC 99.9 DELTA 0.25 P_DML 0.001 P_DMR 0.01 DMR_DELTA 0.1 DMR_MIN_LEN 50 DMR_MIN_CPG 3 CORES 4 
+2026-11-28 13:48:37 | reading SsParrT0_1.CpG.CpG_report.merged_CpG_evidence.cov.gz 
+2026-11-28 13:49:04 | reading SsParrT0_2.CpG.CpG_report.merged_CpG_evidence.cov.gz 
+2026-11-28 13:49:28 | reading SsParrVac_1.CpG.CpG_report.merged_CpG_evidence.cov.gz 
+2026-11-28 13:49:51 | reading SsParrVac_2.CpG.CpG_report.merged_CpG_evidence.cov.gz 
+2026-11-28 13:51:16 | CpGs passing coverage filters in all libraries: 6352986 
+null device 
+          1 
+2026-11-28 13:51:59 | QC written 
+2026-11-28 13:51:59 | DMLtest on 6352986 CpGs 
+Smoothing ...
+Estimating dispersion for each CpG site, this will take a while ...
+Computing test statistics ...
+2026-11-28 14:13:39 | DMLs: 43 
+2026-11-28 14:13:51 | DMRs: 264 
+    level  tested significant hyper_in_Vac hypo_in_Vac significant_consistent
+   <char>   <int>       <int>        <int>       <int>                  <int>
+1:    DML 6352986          43            9          34                     42
+2:    DMR 6352986         264           80         184                    244
+2026-11-28 14:14:41 | finished 

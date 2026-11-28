@@ -1,0 +1,7 @@
+run	set	terms_tested	fdr_lt_0.05	fdr_lt_0.10	p_lt_0.001
+real	all	4634	0	0	0
+real	diff30	4634	0	0	0
+swap1	all	4634	0	0	1
+swap1	diff30	4634	0	0	0
+swap2	all	4634	3	4	6
+swap2	diff30	4634	0	0	0

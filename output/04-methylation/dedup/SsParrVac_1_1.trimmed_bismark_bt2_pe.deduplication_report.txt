@@ -1,0 +1,7 @@
+
+Total number of alignments analysed in /home/shared/8TB_HDD_03/sr320/github/project-salmon-vaccine-wgbs/output/03-bismark/SsParrVac_1_1.trimmed_bismark_bt2_pe.bam:	49480678
+Total number duplicated alignments removed:	6864408 (13.87%)
+Duplicated alignments were found at:	5902112 different position(s)
+
+Total count of deduplicated leftover sequences: 42616270 (86.13% of total)
+

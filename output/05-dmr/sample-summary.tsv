@@ -1,0 +1,5 @@
+id	condition	cpgs_ge_min_cov	median_cov	cpgs_all_libraries	mean_pct_meth	pct_cpgs_over_80	pct_cpgs_under_20
+SsParrT0_1	T0	15981843	7	6352986	85.41	75.74	4.23
+SsParrT0_2	T0	15895195	7	6352986	84.79	73.47	4.3
+SsParrVac_1	Vac	16056239	7	6352986	83.4	70.17	4.37
+SsParrVac_2	Vac	15955711	7	6352986	83.13	69.36	4.41

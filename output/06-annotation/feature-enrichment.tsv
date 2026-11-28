@@ -1,0 +1,13 @@
+feature	set	n	pct	fold_vs_tested
+exon	CpGs_in_DMRs	414	7.1	1.73
+intergenic	CpGs_in_DMRs	2383	40.8	0.94
+intron	CpGs_in_DMRs	2014	34.5	0.75
+promoter	CpGs_in_DMRs	1031	17.6	2.75
+exon	DMLs	27	5.7	1.39
+intergenic	DMLs	188	39.7	0.92
+intron	DMLs	149	31.4	0.68
+promoter	DMLs	110	23.2	3.62
+exon	tested_CpGs	262491	4.1	1
+intergenic	tested_CpGs	2750590	43.3	1
+intron	tested_CpGs	2934005	46.2	1
+promoter	tested_CpGs	405900	6.4	1

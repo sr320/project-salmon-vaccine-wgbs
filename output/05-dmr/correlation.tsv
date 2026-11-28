@@ -1,0 +1,5 @@
+sample	SsParrT0_1	SsParrT0_2	SsParrVac_1	SsParrVac_2
+SsParrT0_1	1	0.7788	0.7655	0.7584
+SsParrT0_2	0.7788	1	0.7574	0.7508
+SsParrVac_1	0.7655	0.7574	1	0.7497
+SsParrVac_2	0.7584	0.7508	0.7497	1

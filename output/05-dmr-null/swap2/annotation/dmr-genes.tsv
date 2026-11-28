@@ -1,0 +1,139 @@
+gene	description	biotype	n_dmr	best_tier	max_abs_diff	directions	features
+LOC106590128	plexin domain-containing protein 2	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.522	hyper	intron
+arhgap36	Rho GTPase activating protein 36	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.515	hypo	intron
+LOC106589783	KH domain-containing, RNA-binding, signal transduction-associated protein 2	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.491	hypo	intron
+LOC106580736	SH3KBP1-binding protein 1	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.471	hypo	promoter
+LOC106582702	uncharacterized LOC106582702	lncRNA	1	A (|diff| >= 0.4, FDR ~0.15)	0.442	hypo	promoter
+arl13a	ADP-ribosylation factor-like 13A	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.436	hypo	promoter
+LOC106590453	receptor-type tyrosine-protein kinase FLT3	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.43	hypo	exon
+LOC106609300	potassium voltage-gated channel subfamily D member 2	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.418	hyper	promoter
+LOC106604784	putative methyltransferase NSUN7	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.408	hypo	promoter
+LOC106567875	sodium/potassium-transporting ATPase subunit beta-2	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.401	hyper	intron
+LOC106598943	artemin	protein_coding	1	A (|diff| >= 0.4, FDR ~0.15)	0.401	hypo	exon
+LOC106584089	neuromedin-U	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.387	hypo	intron
+ttll12	tubulin tyrosine ligase-like family, member 12	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.386	hyper	intron
+LOC106572010	ras-specific guanine nucleotide-releasing factor RalGPS1	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.383	hypo	intron
+LOC106613731	uncharacterized LOC106613731	lncRNA	2	B (|diff| >= 0.3, FDR ~0.26)	0.381	hyper	intron
+si:ch73-105b23.6	uncharacterized si:ch73-105b23.6	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.38	hyper	exon
+LOC106601502	growth arrest-specific protein 7	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.378	hypo	intron
+ccl25a	chemokine (C-C motif) ligand 25a	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.375	hyper	exon
+zgc:113516	Ethanolamine kinase 1	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.37	hyper	intron
+LOC106561162	uncharacterized LOC106561162	lncRNA	1	B (|diff| >= 0.3, FDR ~0.26)	0.369	hyper	promoter
+got1l1	glutamic-oxaloacetic transaminase 1 like 1	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.362	hypo	exon
+LOC106587082	uncharacterized LOC106587082	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.359	hyper	promoter
+LOC106602765	F-box only protein 41	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.359	hypo	intron
+LOC106563525	growth arrest-specific protein 2	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.357	hypo	promoter
+LOC123723830	regulator of G-protein signaling protein-like	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.352	hypo	intron
+LOC106574626	pyruvate kinase PKM	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.351	hypo	promoter
+LOC106588345	CDC42 small effector protein 1	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.349	hypo	intron
+LOC106564483	RNA-binding protein 20	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.344	hyper	promoter
+LOC106563503	transmembrane protein 179B	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.341	hyper	intron
+LOC106569872	semaphorin-4A	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.338	hypo	intron
+LOC106581516	collagen alpha-1(XXVI) chain	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.335	hypo	intron
+LOC106599833	protocadherin beta-16-like	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.331	hypo	exon
+LOC106611851	protocadherin gamma-A11	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.331	hypo	exon
+LOC106611852	protocadherin beta-16	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.331	hypo	exon
+LOC106560269	platelet-derived growth factor receptor alpha	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.33	hyper	exon
+LOC106560669	gamma-aminobutyric acid receptor subunit alpha-5	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.33	hyper	promoter
+LOC106565470	E3 ubiquitin-protein ligase DTX3L	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.326	hyper	exon
+LOC106570443	chloride channel CLIC-like protein 1	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.325	hyper	intron
+slc35f1	solute carrier family 35 member F1	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.322	hypo	intron
+LOC106613924	neuroligin-1	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.318	hypo	intron
+LOC106571624	kelch repeat and BTB domain-containing protein 11	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.316	hypo	exon
+nwd2	NACHT and WD repeat domain containing 2	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.315	hypo	intron
+znf385b	zinc finger protein 385B	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.315	hypo	intron
+LOC123723882	zinc finger protein 883	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.314	hypo	intron
+LOC106581452	vomeronasal type-2 receptor 1-like	pseudogene	1	B (|diff| >= 0.3, FDR ~0.26)	0.311	hyper	intergenic
+LOC106582848	contactin-3	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.309	hyper	intron
+LOC106561785	gliomedin	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.306	hypo	exon
+nhsl3	NHS like 3	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.305	hypo	exon
+LOC106587130	anoctamin-1	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.304	hyper	exon
+LOC106587132	uncharacterized LOC106587132	lncRNA	1	B (|diff| >= 0.3, FDR ~0.26)	0.304	hyper	exon
+LOC106608931	arrestin red cell-like	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.304	hyper	exon
+LOC106608932	mediator of RNA polymerase II transcription subunit 11	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.304	hyper	exon
+garnl3	GTPase activating Rap/RanGAP domain like 3	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.303	hyper	intron
+LOC106578255	histone H1.0-B	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.302	hypo	exon
+LOC106586030	guanine nucleotide-binding protein G(I)/G(S)/G(O) subunit gamma-13	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.301	hypo	promoter
+LOC106578577	cadherin-10	protein_coding	1	B (|diff| >= 0.3, FDR ~0.26)	0.3	hyper	intron
+LOC106581501	glutamate receptor ionotropic, kainate 1	protein_coding	1	C (all, FDR ~0.35)	0.299	hyper	exon
+irx1	iroquois homeobox 1	protein_coding	1	C (all, FDR ~0.35)	0.299	hyper	promoter
+LOC106561945	activating molecule in BECN1-regulated autophagy protein 1A	protein_coding	2	C (all, FDR ~0.35)	0.296	hypo	intron
+LOC106574539	helix-loop-helix protein 2-like	protein_coding	1	C (all, FDR ~0.35)	0.295	hypo	promoter
+LOC106560212	fibroblast growth factor receptor 3	protein_coding	1	C (all, FDR ~0.35)	0.294	hyper	intron
+LOC106565422	guanine nucleotide exchange factor MSS4-like	protein_coding	1	C (all, FDR ~0.35)	0.294	hyper	promoter
+LOC106578303	serine/threonine-protein kinase BRSK2	protein_coding	1	C (all, FDR ~0.35)	0.294	hypo	promoter
+map3k7cl	map3k7 C-terminal like	protein_coding	1	C (all, FDR ~0.35)	0.292	hypo	intron
+LOC106566439	NSFL1 cofactor p47	protein_coding	1	C (all, FDR ~0.35)	0.291	hypo	promoter
+LOC106585126	vacuolar protein sorting-associated protein 37B-like	protein_coding	1	C (all, FDR ~0.35)	0.291	hyper	intron
+LOC106587094	leucine zipper protein 2	protein_coding	1	C (all, FDR ~0.35)	0.291	hypo	intron
+LOC123725427	uncharacterized LOC123725427	protein_coding	1	C (all, FDR ~0.35)	0.29	hyper	promoter
+LOC106570188	LIX1-like protein	protein_coding	1	C (all, FDR ~0.35)	0.288	hypo	intron
+LOC106560291	growth hormone-inducible transmembrane protein-like	transcribed_pseudogene	1	C (all, FDR ~0.35)	0.286	hypo	promoter
+LOC123738507	carbohydrate sulfotransferase 3	protein_coding	1	C (all, FDR ~0.35)	0.286	hypo	promoter
+cln6b	CLN6 transmembrane ER protein b	protein_coding	1	C (all, FDR ~0.35)	0.286	hyper	promoter
+scn1laa	sodium channel, voltage-gated, type I-like, alpha	protein_coding	1	C (all, FDR ~0.35)	0.286	hypo	intron
+LOC106570076	RNA-binding motif, single-stranded-interacting protein 3	protein_coding	1	C (all, FDR ~0.35)	0.285	hyper	intron
+LOC106577159	uncharacterized LOC106577159	protein_coding	1	C (all, FDR ~0.35)	0.285	hypo	promoter
+opn5	opsin 5	protein_coding	1	C (all, FDR ~0.35)	0.285	hyper	promoter
+LOC106564746	puromycin-sensitive aminopeptidase	protein_coding	1	C (all, FDR ~0.35)	0.283	hypo	promoter
+LOC106564749	UPF0669 protein C6orf120 homolog	protein_coding	1	C (all, FDR ~0.35)	0.283	hypo	promoter
+LOC106605368	T-cell differentiation antigen CD6	protein_coding	1	C (all, FDR ~0.35)	0.28	hypo	intron
+cfap418	cilia and flagella associated protein 418	protein_coding	1	C (all, FDR ~0.35)	0.28	hypo	intron
+ldlrad3	low density lipoprotein receptor class A domain containing 3	protein_coding	1	C (all, FDR ~0.35)	0.279	hyper	intron
+rab20	RAB20, member RAS oncogene family	protein_coding	1	C (all, FDR ~0.35)	0.279	hypo	exon
+LOC106586539	syntaxin-19	protein_coding	1	C (all, FDR ~0.35)	0.278	hypo	intron
+ube2j1	ubiquitin-conjugating enzyme E2, J1	protein_coding	1	C (all, FDR ~0.35)	0.278	hyper	intron
+LOC106612839	TLC domain-containing protein 2	protein_coding	1	C (all, FDR ~0.35)	0.277	hyper	intron
+rxrga	retinoid x receptor, gamma a	protein_coding	1	C (all, FDR ~0.35)	0.277	hyper	exon
+trnal-aag_7	transfer RNA leucine (anticodon AAG)	tRNA	1	C (all, FDR ~0.35)	0.277	hyper	promoter
+LOC106609866	palmitoyltransferase ZDHHC5-A	protein_coding	1	C (all, FDR ~0.35)	0.276	hypo	promoter
+LOC106561712	potassium voltage-gated channel subfamily D member 2	protein_coding	1	C (all, FDR ~0.35)	0.275	hypo	intron
+LOC106597755	NACHT, LRR and PYD domains-containing protein 12	protein_coding	1	C (all, FDR ~0.35)	0.275	hyper	intron
+LOC106593768	oocyte zinc finger protein XlCOF6.1-like	protein_coding	1	C (all, FDR ~0.35)	0.274	hyper	promoter
+LOC106610164	neuronal membrane glycoprotein M6-a	protein_coding	1	C (all, FDR ~0.35)	0.274	hypo	exon
+LOC106587409	lysozyme g	protein_coding	1	C (all, FDR ~0.35)	0.273	hyper	exon
+LOC123729819	uncharacterized LOC123729819	lncRNA	1	C (all, FDR ~0.35)	0.273	hyper	intron
+LOC106600933	heme-binding protein 2	protein_coding	1	C (all, FDR ~0.35)	0.271	hyper	promoter
+LOC106590197	eukaryotic translation initiation factor 4 gamma 3	protein_coding	1	C (all, FDR ~0.35)	0.27	hyper	promoter
+LOC106613046	uncharacterized LOC106613046	lncRNA	1	C (all, FDR ~0.35)	0.27	hyper	promoter
+LOC123724149	uncharacterized LOC123724149	lncRNA	1	C (all, FDR ~0.35)	0.27	hyper	promoter
+LOC106570685	receptor-like protein 9b	pseudogene	1	C (all, FDR ~0.35)	0.268	hypo	intergenic
+cirop	ciliated left-right organizer metallopeptidase	protein_coding	1	C (all, FDR ~0.35)	0.268	hypo	promoter
+LOC106582968	transcription factor HES-5	protein_coding	1	C (all, FDR ~0.35)	0.267	hypo	exon
+LOC106609865	uncharacterized LOC106609865	lncRNA	1	C (all, FDR ~0.35)	0.267	hypo	intron
+LOC106567375	sterile alpha motif domain-containing protein 11	protein_coding	1	C (all, FDR ~0.35)	0.265	hyper	intron
+LOC106583452	voltage-dependent calcium channel subunit alpha-2/delta-3	protein_coding	2	C (all, FDR ~0.35)	0.262	hyper	intron
+LOC106586780	SH3 and PX domain-containing protein 2A	protein_coding	1	C (all, FDR ~0.35)	0.261	hypo	intron
+LOC106594300	gastrula zinc finger protein XlCGF26.1-like	protein_coding	1	C (all, FDR ~0.35)	0.261	hyper	intron
+LOC106565299	voltage-dependent L-type calcium channel subunit alpha-1D	protein_coding	1	C (all, FDR ~0.35)	0.26	hypo	intron
+LOC106569756	insulin receptor	protein_coding	1	C (all, FDR ~0.35)	0.259	hypo	intron
+LOC106604958	AF4/FMR2 family member 2	protein_coding	1	C (all, FDR ~0.35)	0.259	hypo	exon
+LOC106608247	mitogen-activated protein kinase kinase kinase kinase 3	protein_coding	1	C (all, FDR ~0.35)	0.259	hypo	intron
+LOC106603667	roundabout homolog 1	protein_coding	1	C (all, FDR ~0.35)	0.258	hypo	promoter
+LOC123740618	zinc finger protein 436-like	protein_coding	1	C (all, FDR ~0.35)	0.258	hypo	intron
+LOC123744719	uncharacterized LOC123744719	lncRNA	1	C (all, FDR ~0.35)	0.257	hypo	intron
+arhgap35a	Rho GTPase activating protein 35a	protein_coding	1	C (all, FDR ~0.35)	0.257	hypo	intron
+LOC106608614	Kv channel-interacting protein 4	protein_coding	1	C (all, FDR ~0.35)	0.256	hyper	intron
+LOC123730394	collagen alpha-1(III) chain-like	pseudogene	2	C (all, FDR ~0.35)	0.256	hypo	intron
+LOC106578732	40S ribosomal protein S20	protein_coding	1	C (all, FDR ~0.35)	0.253	hyper	promoter
+LOC106600406	proline-rich receptor-like protein kinase PERK8	protein_coding	1	C (all, FDR ~0.35)	0.253	hyper	promoter
+LOC106613666	unconventional myosin-IXb	protein_coding	1	C (all, FDR ~0.35)	0.248	hypo	exon
+zdhhc8b	zinc finger DHHC-type palmitoyltransferase 8b	protein_coding	1	C (all, FDR ~0.35)	0.247	hypo	intron
+LOC106582605	voltage-dependent calcium channel subunit alpha-2/delta-2	protein_coding	1	C (all, FDR ~0.35)	0.242	hypo	intron
+LOC106612793	dual specificity protein phosphatase 14	protein_coding	1	C (all, FDR ~0.35)	0.242	hyper	exon
+tspan2b	tetraspanin 2b	protein_coding	1	C (all, FDR ~0.35)	0.241	hypo	intron
+LOC106578496	retinal-specific phospholipid-transporting ATPase ABCA4-like	protein_coding	1	C (all, FDR ~0.35)	0.24	hypo	intron
+LOC123724448	uncharacterized LOC123724448	lncRNA	1	C (all, FDR ~0.35)	0.238	hyper	intron
+LOC123744599	uncharacterized LOC123744599	lncRNA	1	C (all, FDR ~0.35)	0.238	hyper	intron
+LOC123731479	uncharacterized LOC123731479	lncRNA	1	C (all, FDR ~0.35)	0.237	hyper	promoter
+sult2st2	sulfotransferase family 2, cytosolic sulfotransferase 2	protein_coding	1	C (all, FDR ~0.35)	0.237	hyper	promoter
+LOC106565263	casein kinase II subunit alpha	protein_coding	1	C (all, FDR ~0.35)	0.234	hypo	intron
+LOC106574545	ATP-binding cassette sub-family C member 4	protein_coding	1	C (all, FDR ~0.35)	0.233	hypo	intron
+LOC106608810	interferon-induced very large GTPase 1	protein_coding	1	C (all, FDR ~0.35)	0.233	hypo	exon
+LOC123728103	uncharacterized LOC123728103	lncRNA	1	C (all, FDR ~0.35)	0.233	hyper	intron
+LOC106608691	uncharacterized LOC106608691	lncRNA	1	C (all, FDR ~0.35)	0.232	hyper	promoter
+gulp1a	GULP PTB domain containing engulfment adaptor 1a	protein_coding	1	C (all, FDR ~0.35)	0.229	hypo	promoter
+LOC123742453	uncharacterized LOC123742453	lncRNA	1	C (all, FDR ~0.35)	0.222	hyper	intron
+LOC106570812	up-regulator of cell proliferation	protein_coding	1	C (all, FDR ~0.35)	0.216	hyper	promoter
+LOC106599779	voltage-dependent R-type calcium channel subunit alpha-1E	protein_coding	1	C (all, FDR ~0.35)	0.179	hyper	intron
+LOC106563815	rapamycin-insensitive companion of mTOR	protein_coding	1	C (all, FDR ~0.35)	0.014	hypo	exon
