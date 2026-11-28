@@ -257,6 +257,7 @@
       <li><a href="https://github.com/sr320/project-salmon-vaccine-wgbs/blob/main/code/03-bismark.sh">Bismark alignment script</a></li>
       <li><a href="https://github.com/sr320/project-salmon-vaccine-wgbs/blob/main/code/04-dedup-methylation.sh">Deduplication and methylation extraction script</a></li>
       <li><a href="https://github.com/sr320/project-salmon-vaccine-wgbs/blob/main/code/05-dmr.R">Differential methylation script (DSS)</a></li>
+      <li><a href="https://github.com/sr320/project-salmon-vaccine-wgbs/blob/main/code/06-annotate-dmr.R">DMR gene annotation script</a></li>
     </ul>
   </div>
   <div class="card links">
@@ -278,7 +279,7 @@
 <script>
 /* ===== Update this block as the analysis moves forward ===== */
 const DATA = {
-  updated: "2026-11-28 14:20 PST, DMRs checked against label swaps",
+  updated: "2026-11-28 14:30 PST, DMRs annotated to genes",
   steps: [
     { title: "Raw data and metadata", status: "done",
       detail: "4 paired-end libraries received; checksums recorded; <code>Metadata.tsv</code> cleaned." },
@@ -294,6 +295,9 @@ const DATA = {
       detail: "Per-context calls, bedGraph, genome-wide CpG report and strand-merged CpG coverage for all four libraries, ignoring read-end bases flagged by M-bias (<code>IGNORE_R1=4 IGNORE_R2=8 IGNORE_3P_R2=1</code>). 1.9 billion cytosines called per library; CpG methylation 85.2%, 83.5%, 82.5% and 82.0%; CHG and CHH 0.3–0.4%. 77–79% of the genome's 49.0 million CpGs are covered, at about 4.5–4.9 reads on average (see findings). 3.2–5.5 h per library at low priority." },
     { title: "Differential methylation", status: "done", when: "First run Nov 28 12:03",
       detail: "DSS with smoothing compares Vac with T0 (n = 2 per group) on CpGs with ≥ 5 reads in all four libraries. Calls single CpGs (difference > 25 points, posterior ≥ 0.999) and regions (≥ 3 CpGs, ≥ 50 bp, ≥ 10-point difference). Each call is flagged when both Vac replicates sit on the same side of both T0 replicates, the more reliable subset at this sample size. Sample correlation and PCA come first, to check the T0_1 batch. The batch cannot be modeled because it falls entirely in the T0 group. <b>First run:</b> 6.35 million CpGs tested; 699 DMRs (444 lower and 255 higher in Vac) and 474 single CpGs called (see findings)." }
+,
+    { title: "Gene annotation", status: "done", when: "Nov 28 14:25",
+      detail: "DMRs and single CpGs annotated with the NCBI RefSeq gene models for Ssal_v3.1 (65,350 genes): feature class (promoter, −2,000 to +500 bp of a TSS; exon; intron; intergenic), overlapping genes and nearest TSS, plus a confidence tier from the label-swap check. 456 genes (394 protein-coding) have a DMR in their body or promoter." }
   ],
   findings: [
     { level: "serious", tag: "Design risk",
@@ -307,7 +311,11 @@ const DATA = {
     { level: "info", tag: "Results",
       title: "699 candidate DMRs, about two-thirds above the chance level",
       body: "DSS on 6.35 million CpGs (≥ 5 reads in all four libraries) called <b>699 DMRs</b>: 444 hypomethylated and 255 hypermethylated in Vac. They are a median 261 bp long with 7 CpGs, and the median difference is 31 points (19 differ by more than 50). 687 are on assembled chromosomes, spread over all 29. 678 are consistent, with both Vac replicates on the same side of both T0 replicates. 474 single CpGs also pass (difference > 25 points, FDR ≤ 0.002). Genome-wide, Vac is slightly lower too: 69–70% of tested CpGs are above 80% methylation against 73–76% in T0.",
-      action: "<b>Checked against chance:</b> rerunning DSS on the only two other ways to split four libraries into pairs (each mixing T0 and Vac) gave 264 and 225 DMRs and 43 and 80 single CpGs. So roughly a third of the 699 DMRs (estimated false discovery rate 0.35), but only about 1 in 8 of the single CpGs, are what this design produces by chance. Larger differences hold up better: for DMRs differing by ≥ 40 points the estimate falls to 0.15 (84 DMRs; 0.08 for the 24 with ≥ 10 CpGs). <b>Next:</b> annotate DMRs to genes, prioritising the ≥ 30–40 point set, and treat the rest as candidates." },
+      action: "<b>Checked against chance:</b> rerunning DSS on the only two other ways to split four libraries into pairs (each mixing T0 and Vac) gave 264 and 225 DMRs and 43 and 80 single CpGs. So roughly a third of the 699 DMRs (estimated false discovery rate 0.35), but only about 1 in 8 of the single CpGs, are what this design produces by chance. Larger differences hold up better: for DMRs differing by ≥ 40 points the estimate falls to 0.15 (84 DMRs; 0.08 for the 24 with ≥ 10 CpGs). The ≥ 40-point set is the one to follow up; treat the rest as candidates (gene annotation below)." },
+    { level: "info", tag: "Annotation",
+      title: "456 genes carry a DMR; promoter enrichment is not specific to vaccination",
+      body: "Of the 699 DMRs, 149 are in promoters, 63 in exons, 215 in introns and 272 intergenic. CpGs in DMRs are 2.75× more common in promoters than tested CpGs overall, <b>but the label-swap DMRs show the same enrichment (3.1× and 2.7×)</b>, so it reflects where DSS can detect variable methylation, not a vaccine effect. The 84 tier-A DMRs (≥ 40-point difference, estimated FDR about 0.15) touch 62 genes, including several with immune roles: interferon-induced very large GTPase 1 (promoter, lower in Vac), <i>calcoco2</i>/NDP52 (promoter, lower), FLT3 (promoter, lower) and TRIM39 (lower).",
+      action: "<b>Caution:</b> these are individual candidates, not an enrichment result, and no gene-set test has been run. Tables: <code>output/06-annotation/dmr-annotated.tsv</code> and <code>dmr-genes.tsv</code>. <b>Possible next:</b> GO enrichment against genes near tested CpGs, run on the real and label-swap sets alike." },
     { level: "warning", tag: "Coverage",
       title: "CpG coverage is low: about 5 reads per CpG",
       body: "After deduplication, a covered CpG has on average 4.5–4.9 reads (median 4) in each library, both strands combined. 32–33% of the genome's 49.0 million CpGs reach 5 reads in a library, but only <b>6.4 million (13.1%) reach 5 reads in all four</b>, the filter the DMR script uses. 21–23% of CpGs have no reads at all, probably mostly in repeats and duplicated regions where reads cannot map uniquely. <code>SsParrT0_1</code> has the most CpGs at ≥ 10 reads (9.3% against 5.9–6.9%), from its lower duplication.",
