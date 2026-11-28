@@ -3,3 +3,12 @@
 data/genome/
 output/03-bismark/tmp/
 output/04-methylation/**/*.gz
+
+# Large or regenerable analysis outputs; small result tables stay tracked.
+output/**/*.rds
+output/**/dmltest.tsv.gz
+output/**/*.fq.gz
+output/03-bismark/unaligned-check/
+output/03-bismark/*.html
+output/04-methylation/*.html
+output/04-methylation/*.log
