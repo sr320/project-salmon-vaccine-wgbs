@@ -278,7 +278,7 @@
 <script>
 /* ===== Update this block as the analysis moves forward ===== */
 const DATA = {
-  updated: "2026-11-28 11:40 PST, extraction done",
+  updated: "2026-11-28 13:50 PST, first DMR results",
   steps: [
     { title: "Raw data and metadata", status: "done",
       detail: "4 paired-end libraries received; checksums recorded; <code>Metadata.tsv</code> cleaned." },
@@ -292,18 +292,22 @@ const DATA = {
       detail: "<code>deduplicate_bismark</code> removed 4.9% of aligned pairs in <code>SsParrT0_1</code> and 13.9–15.6% in the other three, leaving 42–54 million unique pairs per library. The M-bias tables show methylation by read position (see findings for the suggested ignore settings). About 1 h per library at low priority." },
     { title: "Methylation extraction", status: "done", when: "Nov 28 11:31",
       detail: "Per-context calls, bedGraph, genome-wide CpG report and strand-merged CpG coverage for all four libraries, ignoring read-end bases flagged by M-bias (<code>IGNORE_R1=4 IGNORE_R2=8 IGNORE_3P_R2=1</code>). 1.9 billion cytosines called per library; CpG methylation 85.2%, 83.5%, 82.5% and 82.0%; CHG and CHH 0.3–0.4%. 77–79% of the genome's 49.0 million CpGs are covered, at about 4.5–4.9 reads on average (see findings). 3.2–5.5 h per library at low priority." },
-    { title: "Differential methylation", status: "scheduled", when: "Ready to run",
-      detail: "DSS with smoothing compares Vac with T0 (n = 2 per group) on CpGs with ≥ 5 reads in all four libraries. Calls single CpGs (difference > 25 points, posterior ≥ 0.999) and regions (≥ 3 CpGs, ≥ 50 bp, ≥ 10-point difference). Each call is flagged when both Vac replicates sit on the same side of both T0 replicates, the more reliable subset at this sample size. Sample correlation and PCA come first, to check the T0_1 batch. The batch cannot be modeled because it falls entirely in the T0 group." }
+    { title: "Differential methylation", status: "done", when: "First run Nov 28 12:03",
+      detail: "DSS with smoothing compares Vac with T0 (n = 2 per group) on CpGs with ≥ 5 reads in all four libraries. Calls single CpGs (difference > 25 points, posterior ≥ 0.999) and regions (≥ 3 CpGs, ≥ 50 bp, ≥ 10-point difference). Each call is flagged when both Vac replicates sit on the same side of both T0 replicates, the more reliable subset at this sample size. Sample correlation and PCA come first, to check the T0_1 batch. The batch cannot be modeled because it falls entirely in the T0 group. <b>First run:</b> 6.35 million CpGs tested; 699 DMRs (444 lower and 255 higher in Vac) and 474 single CpGs called (see findings)." }
   ],
   findings: [
     { level: "serious", tag: "Design risk",
       title: "Sequencing run is partly confounded with condition",
       body: "<code>SsParrT0_1</code> was sequenced on a different flowcell and run (22MGM5LT4, run 97) from the other three libraries (22MG7GLT4, lane 6, run 94). With two replicates per group, a run effect on this one library cannot be separated from biology.",
-      action: "<b>Next:</b> check whether T0_1 clusters apart from the others in the sample PCA from the differential methylation script; treat T0-specific signals with caution." },
+      action: "<b>Checked in PCA:</b> <code>SsParrT0_1</code> does not stand apart. PC1 (48% of variance) separates the two T0 libraries from the two Vac libraries, and T0_1 and T0_2 are the most correlated pair (r = 0.78 against 0.75–0.77). The run effect cannot be ruled out, but it does not dominate. In 30 of 699 DMRs, T0_1 alone differs from Vac while T0_2 does not; treat those with caution." },
     { level: "warning", tag: "Sample quality",
       title: "SsParrT0_1 has many more short inserts",
       body: "6.0% of its R1 reads run into adapter, against 0.45–1.03% for the other libraries. 1.8% of its fragments are 100 bp or shorter, versus 0.3–0.8%. This suggests more DNA fragmentation or a different size selection.",
       action: "<b>Confirmed in alignment:</b> its aligned fragments average 233 bp, against about 400 bp for the other three. It also has far fewer PCR duplicates and, after extraction, the most CpGs at ≥ 10 reads, so its library is not weaker, just different." },
+    { level: "info", tag: "First results",
+      title: "699 candidate DMRs, mostly lower methylation after vaccination",
+      body: "DSS on 6.35 million CpGs (≥ 5 reads in all four libraries) called <b>699 DMRs</b>: 444 hypomethylated and 255 hypermethylated in Vac. They are a median 261 bp long with 7 CpGs, and the median difference is 31 points (19 differ by more than 50). 687 are on assembled chromosomes, spread over all 29. 678 are consistent, with both Vac replicates on the same side of both T0 replicates. 474 single CpGs also pass (difference > 25 points, FDR ≤ 0.002). Genome-wide, Vac is slightly lower too: 69–70% of tested CpGs are above 80% methylation against 73–76% in T0.",
+      action: "<b>Caution:</b> with n = 2 per group, the background rate of DMRs is unknown. <b>Next:</b> rerun with the two label-swapped pairings (T0_1 + Vac_1 against T0_2 + Vac_2, and the other split) to see how many DMRs arise by chance, then annotate the surviving DMRs to genes." },
     { level: "warning", tag: "Coverage",
       title: "CpG coverage is low: about 5 reads per CpG",
       body: "After deduplication, a covered CpG has on average 4.5–4.9 reads (median 4) in each library, both strands combined. 32–33% of the genome's 49.0 million CpGs reach 5 reads in a library, but only <b>6.4 million (13.1%) reach 5 reads in all four</b>, the filter the DMR script uses. 21–23% of CpGs have no reads at all, probably mostly in repeats and duplicated regions where reads cannot map uniquely. <code>SsParrT0_1</code> has the most CpGs at ≥ 10 reads (9.3% against 5.9–6.9%), from its lower duplication.",
@@ -369,7 +373,11 @@ const openIssues = DATA.findings.filter((f) => f.level === "serious" || f.level 
 const kpis = [
   { label: "Libraries", value: DATA.samples.length, note: "2 before · 2 after vaccination" },
   { label: "Read pairs", value: (totalPairs / 1e6).toFixed(0) + "M", note: "2 × 151 bp, ~7–8× raw coverage each" },
-  { label: "Pipeline steps done", value: doneSteps + " / " + DATA.steps.length, note: (DATA.steps.find((s) => s.status === "running") ? DATA.steps.find((s) => s.status === "running").title + " in progress" : DATA.steps.find((s) => s.status === "scheduled")?.title + " next") },
+  { label: "Pipeline steps done", value: doneSteps + " / " + DATA.steps.length, note: (() => {
+      const run = DATA.steps.find((s) => s.status === "running");
+      const next = DATA.steps.find((s) => s.status === "scheduled" || s.status === "planned");
+      return run ? run.title + " in progress" : next ? next.title + " next" : "All steps run; follow-up checks in findings";
+    })() },
   { label: "Open issues", value: openIssues, note: "T0_1 batch and inserts; low CpG coverage" }
 ];
 $("kpis").innerHTML = kpis.map((k) =>
